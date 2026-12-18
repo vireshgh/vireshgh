@@ -1,16 +1,23 @@
-## Hi there 👋
+Hi, I'm Viresh Hiremath 👋
 
-<!--
-**vireshgh/vireshgh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Engineer · 4+ years · React
 
-Here are some ideas to get you started:
+I build data-heavy SaaS dashboards and customer-facing web apps for the airline industry, including products used by Malaysia Airlines.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• ⚛️ Working with React, Redux, REST APIs, AG Grid and Recharts
+• 🚀 Focused on component architecture and rendering performance
+• 🌱 Currently sharpening TypeScript and testing with Jest and React Testing Library
+• 🤖 Using GitHub Copilot and Claude Code in my daily workflow
+• 📍 Bengaluru, India
+
+Tech stack
+
+JavaScript · TypeScript · React · Redux · Context API · HTML5 · CSS3 · Tailwind CSS · Bootstrap · AG Grid · Recharts · Jest · React Testing Library · Git
+
+Featured project
+
+MyMoney: expense tracker with Firebase auth, real-time data and per-user security rules. Live demo
+
+Connect
+
+LinkedIn · vireshgh2@gmail.com
